@@ -1,0 +1,16 @@
+<odoo>
+    <record id="action_autoinfo_data_link_diagnostics" model="ir.actions.act_window">
+        <field name="name">Data Link Diagnostics</field>
+        <field name="res_model">ir.model.data</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem
+        id="menu_autoinfo_data_link_diagnostics"
+        name="Data Link Diagnostics"
+        parent="base.menu_custom"
+        action="action_autoinfo_data_link_diagnostics"
+        groups="base.group_system"
+        sequence="10"
+    />
+</odoo>
